@@ -114,8 +114,7 @@ This enables users to interact with the system using natural voice commands.
 
 ##  Author
 
-**NATARAJ KUMARAN S**  
-https://github.com/nataraj26/Sign-Language-MiniProject?tab=readme-ov-file
+**NATARAJ KUMAARAN S**  
 
 ---
 
